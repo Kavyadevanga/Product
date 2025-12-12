@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Order Success</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  </head>
+  <body>
+    <div class="container success">
+      <div class="success-icon">✓</div>
+      <h1 class="success-title">Order Created Successfully!</h1>
+      <p>Your order has been saved and is ready for processing.</p>
+      <a href="/product/" class="btn btn-primary">Create New Order</a>
+    </div>
+  </body>
+</html>
